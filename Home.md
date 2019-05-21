@@ -1,5 +1,3 @@
-# Hi!
-
 Welcome to the lib docs. 
 
 Feel free to make any suggestion and observation. And remember the lib's philosophy :
