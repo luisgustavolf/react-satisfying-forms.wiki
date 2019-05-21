@@ -1,1 +1,1 @@
-[[Why Satisfying forms?|home]]
+[[Why do i made this?|Why do i made this?]]
